@@ -1,0 +1,9 @@
+
+[{'Name': 'laptop', 'Price': 60000, 'quantity': 5, 'category': 'electronics'},
+ {'Name': 'smartphone', 'Price': 30000, 'quantity': 15, 'category': 'electronics'},
+ {'Name': 'notebook', 'Price': 50, 'quantity': 100, 'category': 'stationery'},
+ {'Name': 'pen', 'Price': 10, 'quantity': 200, 'category': 'stationery'},
+ {'Name': 'tablet', 'Price': 45000, 'quantity': 8, 'category': 'electronics'},
+ {'Name': 'headphone', 'Price': 2000, 'quantity': 20, 'category': 'electronics'},
+ {'Name': 'chair', 'Price': 1500, 'quantity': 3, 'category': 'furniture'}]
+
